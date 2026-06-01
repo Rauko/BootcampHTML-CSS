@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Магазин товарів</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+  <header class="header">
+    <a class="header__logo" href="#">TechShop</a>
+
+    <nav class="header__nav" aria-label="Головне меню">
+      <a class="header__link" href="#">Головна</a>
+      <a class="header__link" href="#products">Товари</a>
+      <a class="header__link" href="#contacts">Контакти</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="products" id="products">
+      <div class="products__container">
+        <h1 class="products__title">Магазин товарів</h1>
+
+        <div class="products__list">
+          <article class="product-card">
+            <img
+              class="product-card__image"
+              src="https://cdnbase.comfy.ua/media/catalog/product/p/o/pos-marshall-major-iv-black-03.jpg"
+              alt="Бездротові навушники"
+            >
+            <div class="product-card__content">
+              <h2 class="product-card__title">Бездротові навушники</h2>
+              <p class="product-card__description">Компактні навушники з чистим звуком та зручним кейсом.</p>
+              <p class="product-card__price">1 499 грн</p>
+              <button class="product-card__button" type="button">Купити</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-card__image"
+              src="https://kiborg.com.ua/image/cache/catalog/unixml/49/4353/rozumniy_smart_godinnik_smart_classic_black-600x600.webp"
+              alt="Смарт-годинник"
+            >
+            <div class="product-card__content">
+              <h2 class="product-card__title">Смарт-годинник</h2>
+              <p class="product-card__description">Годинник для тренувань, сповіщень та щоденного контролю активності.</p>
+              <p class="product-card__price">2 799 грн</p>
+              <button class="product-card__button" type="button">Купити</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-card__image"
+              src="https://s.ek.ua/jpg_zoom1/2957463.jpg"
+              alt="Ноутбук"
+            >
+            <div class="product-card__content">
+              <h2 class="product-card__title">Ноутбук</h2>
+              <p class="product-card__description">Легкий ноутбук для навчання, роботи та перегляду улюбленого контенту.</p>
+              <p class="product-card__price">24 999 грн</p>
+              <button class="product-card__button" type="button">Купити</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="footer__container">
+      <p class="footer__contacts">Телефон: +380 00 000 00 00</p>
+
+      <div class="footer__socials">
+        <a class="footer__link" href="#">Instagram</a>
+        <a class="footer__link" href="#">Facebook</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
